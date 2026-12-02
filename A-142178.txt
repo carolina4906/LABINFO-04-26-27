@@ -28,3 +28,7 @@ git pull origin main
 git add.
 git commit -m "3ª tarefa concluída"
 git push origin main
+
+git add .
+git commit -m "4ª tarefa"
+git push origin main
