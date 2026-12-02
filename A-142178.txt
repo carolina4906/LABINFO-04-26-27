@@ -1,0 +1,30 @@
+NOME: Carolina Barbosa
+NMEC: 142178
+
+----------------------
+
+git init
+touch identificacao.txt
+git add .
+git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+git push
+
+mkdir js
+mkdir css
+cd js
+touch script.js
+echo "//ficheiro de script" > script.js
+touch /workspaces/LABINFO-04-26-27/css/style.css
+cd ..
+ls
+history > cmdsTarefa2.txt
+git add .
+git commit -m "2ª tarefa concluída: pastas js e css criadas."
+git push origin main
+
+git init
+git remote add origin https://github.com/carolina4906/LABINFO-04-26-27.git
+git pull origin main
+git add.
+git commit -m "3ª tarefa concluída"
+git push origin main
