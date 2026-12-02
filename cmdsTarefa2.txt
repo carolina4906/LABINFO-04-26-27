@@ -1,0 +1,22 @@
+    1  git init
+    2  git remote add https://github.com/carolina4906/LABINFO-04-26-27.git
+    3  git remote add origin https://github.com/carolina4906/LABINFO-04-26-27.git
+    4  touch identificacao.txt
+    5  git add .
+    6  git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+    7  git push
+    8  mkdir js
+    9  mkdir css
+   10  cd js
+   11  touch script.js
+   12  echo script.js > "//ficheiro de script"
+   13  echo "//ficheiro de script" > script.js
+   14  touch style.css > /workspaces/LABINFO-04-26-27/css
+   15  touch /workspaces/LABINFO-04-26-27/css/style.css
+   16  cd .
+   17  cd /
+   18  cd /workspaces/LABINFO-04-26-27/
+   19  cd ..
+   20  cd /workspaces/LABINFO-04-26-27/
+   21  ls 
+   22  history > cmdsTarefa2.txt
